@@ -7,7 +7,7 @@
 
 // roygbv -> rvbgyo
 bool sortstring(const char& a, const char& b) {
-  static const std::unordered_map<char, int> precidence {
+  static const std::unordered_map<char, int> precedence {
     {'r', 5},
     {'v', 4},
     {'b', 3},
@@ -15,7 +15,7 @@ bool sortstring(const char& a, const char& b) {
     {'y', 1},
     {'o', 0}
   };
-  return precidence.at(a) > precidence.at(b);
+  return precedence.at(a) > precedence.at(b);
 }
 
 int main() {
