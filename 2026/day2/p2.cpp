@@ -30,7 +30,6 @@ int main() {
 
   int pos = 0;
   int distance = 0;
-  int idx = 0;
   for (char c : input) {
     int target = seq.find(c);
     int dist = (target - pos + len) % len;
